@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Pink Spiral Tee",
+    "price": 20,
+    "image": "data/38481289_0-11-400x400.jpg",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "Red Anime Tee",
+    "price": 18,
+    "image": "data/38549919_0-11-400x400.jpg",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "Anime Hoodie",
+    "price": 25,
+    "image": "data/71Ut8HSgl9L.webp",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "Demon Girl Tee",
+    "price": 22,
+    "image": "data/32947136_0-5-400x400.jpg",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "تيشرت أنمي أبيض",
+    "price": 120,
+    "image": "data/34382588_0-11-400x400.jpg",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "Solo Leveling Hoodie 1",
+    "price": 30,
+    "image": "data/i_m_bi_production_blanks_mtl53ofohwq5goqjo9ke_1462829015,c_25_0_x626,s_313,q_90.webp",
+    "status": "متوفر",
+    "size": "مقاسات"
+  },
+  {
+    "name": "Solo Leveling Hoodie 2",
+    "price": 30,
+    "image": "data/il_600x600.5683701059_2jgf.webp",
+    "status": "متوفر",
+    "size": "مقاسات"
+  }
+]
